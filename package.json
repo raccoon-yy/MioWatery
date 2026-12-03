@@ -1,0 +1,12 @@
+{
+  "name": "miowatery-cloudflare",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node cloudflare/build.mjs",
+    "dev": "npm run build && wrangler dev",
+    "deploy": "npm run build && wrangler deploy",
+    "test": "node cloudflare/check.mjs"
+  },
+  "devDependencies": { "wrangler": "4.152.0" }
+}

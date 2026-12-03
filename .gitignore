@@ -1,0 +1,5 @@
+node_modules/
+.wrangler/
+.cf-public/
+.dev.vars
+.secrets/
